@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Event Manager User",
+    "slug": "comp1786-event-manager-user",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.example.comp1786user"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.comp1786user"
+    }
+  }
+}

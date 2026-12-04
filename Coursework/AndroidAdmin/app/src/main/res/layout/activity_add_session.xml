@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/screen_background">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SESSION DETAILS" android:textColor="@color/blue" android:textStyle="bold"/>
+  <EditText android:id="@+id/sessionNameInput" android:layout_width="match_parent" android:layout_height="52dp" android:hint="Session name *" android:layout_marginTop="14dp" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <TextView android:id="@+id/sessionTimeValue" android:layout_width="match_parent" android:layout_height="52dp" android:gravity="center_vertical" android:padding="12dp" android:background="@drawable/bg_input" android:text="Choose time *" android:layout_marginTop="10dp" android:textColor="@color/navy"/>
+  <Spinner android:id="@+id/sessionTypeSpinner" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp" android:background="@drawable/bg_input"/>
+  <EditText android:id="@+id/speakerInput" android:layout_width="match_parent" android:layout_height="52dp" android:hint="Speaker (optional)" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <EditText android:id="@+id/roomInput" android:layout_width="match_parent" android:layout_height="52dp" android:hint="Room (optional)" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <EditText android:id="@+id/sessionDescriptionInput" android:layout_width="match_parent" android:layout_height="96dp" android:hint="Description (optional)" android:gravity="top" android:inputType="textMultiLine" android:layout_marginTop="10dp" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <Button android:id="@+id/saveSessionButton" android:layout_width="match_parent" android:layout_height="50dp" android:text="Save session" android:textAllCaps="false" android:backgroundTint="@color/navy" android:textColor="@color/white" android:layout_marginTop="18dp"/>
+  <Button android:id="@+id/cancelSessionButton" android:layout_width="match_parent" android:layout_height="46dp" android:text="Cancel" android:textAllCaps="false" android:layout_marginTop="5dp"/>
+ </LinearLayout>
+</ScrollView>

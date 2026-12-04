@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Event Manager - Persistence</string>
+    <string name="dashboard_eyebrow">EVENT MANAGEMENT</string>
+    <string name="dashboard_title">Manage your events.</string>
+    <string name="dashboard_subtitle">Keep the details clear and the planning simple.</string>
+    <string name="hero_eyebrow">YOUR EVENT SPACE</string>
+    <string name="hero_title">Every event, in one place.</string>
+    <string name="hero_description">Create an event entry and keep its key details together.</string>
+    <string name="add_event">Add an event</string>
+    <string name="my_events">Your events</string>
+    <string name="empty_title">No events yet</string>
+    <string name="empty_description">Your event list is ready. Add your first event to get started.</string>
+    <string name="add_event_title">Create an event</string>
+    <string name="add_event_subtitle">Add the essential details below.</string>
+    <string name="back_to_events">BACK TO EVENTS</string>
+    <string name="field_event_name">Event name</string>
+    <string name="field_event_date">Event date</string>
+    <string name="field_event_location">Event location</string>
+    <string name="field_event_organiser">Event organiser</string>
+    <string name="field_event_type">Event type</string>
+    <string name="hint_event_name">e.g. Greenwich Technology Forum</string>
+    <string name="hint_event_location">e.g. Queen Mary Building, London</string>
+    <string name="hint_event_organiser">e.g. Computing Society</string>
+    <string name="date_placeholder">Choose a date</string>
+    <string name="choose_date">Choose date</string>
+    <string name="type_helper">Select one of the five event categories.</string>
+    <string name="save_event">Save event</string>
+    <string name="cancel">Cancel</string>
+    <string name="event_date_line">Date: %1$s</string>
+    <string name="event_location_line">Location: %1$s</string>
+    <string name="event_organiser_line">Organiser: %1$s</string>
+    <string name="date_format_hint">Date format: DD/MM/YYYY</string>
+    <string-array name="event_type_options">
+        <item>Choose an event type</item>
+        <item>Conference</item>
+        <item>Workshop</item>
+        <item>Seminar</item>
+        <item>Social</item>
+        <item>Other</item>
+    </string-array>
+    <plurals name="event_count">
+        <item quantity="one">%d event created</item>
+        <item quantity="other">%d events created</item>
+    </plurals>
+
+    <string name="edit_event_title">Edit event</string>
+    <string name="edit_event_subtitle">Update the event details and save your changes.</string>
+    <string name="update_event">Update event</string>
+    <string name="field_event_amount">Amount (optional)</string>
+    <string name="hint_event_amount">e.g. 250.00</string>
+    <string name="amount_helper">Leave blank if not applicable. If provided, enter a non-negative number.</string>
+    <string name="field_event_status">Event status</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_event_title">Delete event?</string>
+    <string name="delete_event_message">Are you sure you want to delete “%1$s”? This action cannot be undone.</string>
+    <string name="event_added_message">Event saved successfully.</string>
+    <string name="event_updated_message">Event updated successfully.</string>
+    <string name="event_deleted_message">Event deleted.</string>
+    <string name="event_amount_line">Amount: %1$s</string>
+
+</resources>

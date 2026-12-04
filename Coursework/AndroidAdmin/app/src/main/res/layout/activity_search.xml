@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/screen_background">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SEARCH EVENTS AND SESSIONS" android:textColor="@color/blue" android:textStyle="bold"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Events" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+  <EditText android:id="@+id/searchEventQuery" android:layout_width="match_parent" android:layout_height="52dp" android:hint="Search event name or description" android:background="@drawable/bg_input" android:padding="12dp" android:layout_marginTop="6dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Advanced search" android:textColor="@color/navy" android:textStyle="bold" android:layout_marginTop="12dp"/>
+  <TextView android:id="@+id/searchDateValue" android:layout_width="match_parent" android:layout_height="46dp" android:gravity="center_vertical" android:text="Any date" android:textColor="@color/navy" android:padding="10dp" android:background="@drawable/bg_input" android:layout_marginTop="6dp"/>
+  <Button android:id="@+id/chooseSearchDate" android:layout_width="match_parent" android:layout_height="42dp" android:text="Choose date" android:textAllCaps="false"/>
+  <EditText android:id="@+id/searchOrganiser" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Organiser" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <Button android:id="@+id/applyAdvancedSearch" android:layout_width="match_parent" android:layout_height="44dp" android:text="Apply advanced filters" android:textAllCaps="false" android:backgroundTint="@color/navy" android:textColor="@color/white"/>
+  <TextView android:id="@+id/searchEventCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="10dp"/>
+  <ListView android:id="@+id/searchResults" android:layout_width="match_parent" android:layout_height="190dp" android:dividerHeight="1dp"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sessions" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+  <EditText android:id="@+id/searchSessionQuery" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Search session name or description" android:background="@drawable/bg_input" android:padding="12dp"/>
+  <TextView android:id="@+id/searchSessionCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="6dp"/>
+  <ListView android:id="@+id/searchSessionResults" android:layout_width="match_parent" android:layout_height="180dp" android:dividerHeight="1dp"/>
+ </LinearLayout>
+</ScrollView>

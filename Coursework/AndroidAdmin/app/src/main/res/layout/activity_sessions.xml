@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="18dp" android:background="@color/screen_background">
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="EVENT SESSIONS" android:textColor="@color/blue" android:textStyle="bold" android:textSize="11sp"/>
+ <TextView android:id="@+id/sessionsTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Event name" android:textColor="@color/navy" android:textSize="24sp" android:textStyle="bold" android:layout_marginTop="6dp"/>
+ <TextView android:id="@+id/eventDetailMeta" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="5dp"/>
+ <TextView android:id="@+id/sessionCount" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp"/>
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="14dp">
+  <Button android:id="@+id/addSessionButton" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="+ Add session" android:textAllCaps="false" android:backgroundTint="@color/navy" android:textColor="@color/white"/>
+  <Button android:id="@+id/exportScheduleButton" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="Export schedule" android:textAllCaps="false" android:layout_marginStart="6dp"/>
+ </LinearLayout>
+ <TextView android:id="@+id/emptySessions" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="No sessions have been added." android:textColor="@color/text_secondary" android:gravity="center" android:padding="20dp"/>
+ <androidx.recyclerview.widget.RecyclerView android:id="@+id/sessionsList" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

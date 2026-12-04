@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BMI &amp; Wellbeing</string>
+    <string name="app_eyebrow">WELLNESS CHECK  ·  EXERCISE 01</string>
+    <string name="screen_title">A little insight,\none step at a time.</string>
+    <string name="screen_subtitle">Enter your measurements to calculate your Body Mass Index. Use the units that feel familiar to you.</string>
+    <string name="measurement_title">Your measurements</string>
+    <string name="measurement_helper">Choose a unit for each measurement. You can mix metric and imperial units.</string>
+    <string name="weight_label">Weight</string>
+    <string name="height_label">Height</string>
+    <string name="weight_hint">e.g. 70</string>
+    <string name="height_hint">e.g. 175</string>
+    <string name="weight_unit_description">Select whether your weight is in kilograms or pounds</string>
+    <string name="height_unit_description">Select whether your height is in centimetres or metres</string>
+    <string name="weight_input_description">Enter your weight</string>
+    <string name="height_input_description">Enter your height</string>
+    <string name="calculate_button">Calculate my BMI</string>
+    <string name="reset_button">Reset</string>
+    <string name="result_heading">YOUR BMI RESULT</string>
+    <string name="bmi_result_description">Calculated body mass index</string>
+    <string name="bmi_unit">kg/m²</string>
+    <string name="message_underweight">Your result is below the adult healthy-weight range. BMI is only one part of a wider health picture.</string>
+    <string name="message_healthy">Your result is within the adult healthy-weight range. Keep in mind that BMI does not describe overall health on its own.</string>
+    <string name="message_overweight">Your result is above the adult healthy-weight range. BMI should be considered alongside other health information.</string>
+    <string name="message_obesity">Your result is within the adult obesity range. Consider discussing your result with a qualified healthcare professional.</string>
+    <string name="disclaimer_title">A gentle reminder</string>
+    <string name="disclaimer">BMI is a screening measure, not a diagnosis. These categories are intended for adults and may not be suitable for children, teenagers, pregnant people or every individual. For personal health advice, speak with a qualified healthcare professional.</string>
+    <string name="footer_text">Made for a more mindful moment.</string>
+    <string name="error_valid_number">Enter a valid number for %1$s.</string>
+    <string name="error_weight_range">Weight must be equivalent to a value between 1 kg and 500 kg.</string>
+    <string name="error_height_range">Height must be between 0.50 m and 2.50 m.</string>
+    <string name="error_weight_positive">Enter a weight greater than zero.</string>
+    <string name="error_height_positive">Enter a height greater than zero.</string>
+    <string-array name="weight_units">
+        <item>kg</item>
+        <item>lb</item>
+    </string-array>
+    <string-array name="height_units">
+        <item>cm</item>
+        <item>m</item>
+    </string-array>
+</resources>

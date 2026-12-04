@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warm Wellness palette: warm ivory, muted sage and natural greens. -->
+    <color name="screen_background">#F6F5EF</color>
+    <color name="card_background">#FFFEFA</color>
+    <color name="primary">#71866F</color>
+    <color name="primary_dark">#405744</color>
+    <color name="primary_soft">#E8EEE5</color>
+    <color name="accent_clay">#B87960</color>
+    <color name="text_primary">#29372D</color>
+    <color name="text_secondary">#68766B</color>
+    <color name="text_hint">#99A397</color>
+    <color name="input_background">#FBFCF8</color>
+    <color name="input_border">#DCE3D8</color>
+    <color name="button_secondary">#E9EDE6</color>
+    <color name="card_border">#E5E9E0</color>
+
+    <color name="result_underweight">#54778B</color>
+    <color name="result_underweight_soft">#EAF1F4</color>
+    <color name="result_healthy">#52765A</color>
+    <color name="result_healthy_soft">#EAF1E8</color>
+    <color name="result_overweight">#9A713D</color>
+    <color name="result_overweight_soft">#F5EFE2</color>
+    <color name="result_obesity">#A35F53</color>
+    <color name="result_obesity_soft">#F5EAE6</color>
+</resources>
