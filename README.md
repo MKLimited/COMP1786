@@ -7,11 +7,9 @@ native Android projects developed for the COMP1786 module.
 
 - `Coursework/AndroidAdmin` - Native Android Admin application using Kotlin and XML.
 - `Coursework/ReactNativeUser` - Cross-platform User application using React Native and Expo.
-- `Coursework/Supabase` - Shared Supabase PostgreSQL schema and setup documentation.
 - `Logbook/Exercise1_BMI_Kotlin` - BMI Calculator Android application.
 - `Logbook/Exercise2_EventManager` - Event Manager Android application.
 - `Logbook/Exercise3_AndroidPersistence` - Android Persistence application.
-- `Reports` - Individual Coursework Report and CW2 Logbook.
 
 ## Main Coursework Architecture
 
